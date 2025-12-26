@@ -1,0 +1,164 @@
+{
+  "buses": [
+    {
+      "id": "VG-01-AB-2345",
+      "routeId": "route_101",
+      "routeNumber": "101",
+      "routeName": "GTPL → Sama Savli",
+      "currentLocation": {
+        "lat": 22.3039,
+        "lng": 73.1930,
+        "timestamp": "2024-01-15T14:32:00Z"
+      },
+      "currentStop": 5,
+      "nextStop": {
+        "name": "Railway Station",
+        "eta": "2024-01-15T14:35:00Z",
+        "distance": 450
+      },
+      "occupancy": { "current": 45, "capacity": 60 },
+      "status": "active",
+      "delay": 0
+    },
+    {
+      "id": "VG-02-CD-3456",
+      "routeId": "route_5",
+      "routeNumber": "5",
+      "routeName": "LIC → RTO Char Rasta",
+      "currentLocation": {
+        "lat": 22.2900,
+        "lng": 73.1800,
+        "timestamp": "2024-01-15T14:33:00Z"
+      },
+      "currentStop": 8,
+      "nextStop": {
+        "name": "ISCON Circle",
+        "eta": "2024-01-15T14:40:00Z",
+        "distance": 800
+      },
+      "occupancy": { "current": 32, "capacity": 60 },
+      "status": "active",
+      "delay": 0
+    },
+    {
+      "id": "VG-03-EF-4567",
+      "routeId": "route_50",
+      "routeNumber": "50",
+      "routeName": "Tandalja → Akota",
+      "currentLocation": {
+        "lat": 22.2750,
+        "lng": 73.1950,
+        "timestamp": "2024-01-15T14:34:00Z"
+      },
+      "currentStop": 3,
+      "nextStop": {
+        "name": "Bhavanipur",
+        "eta": "2024-01-15T14:42:00Z",
+        "distance": 1200
+      },
+      "occupancy": { "current": 28, "capacity": 55 },
+      "status": "active",
+      "delay": 0
+    },
+    {
+      "id": "VG-04-GH-5678",
+      "routeId": "route_101",
+      "routeNumber": "101",
+      "routeName": "GTPL → Sama Savli",
+      "currentLocation": {
+        "lat": 22.3100,
+        "lng": 73.2000,
+        "timestamp": "2024-01-15T14:35:00Z"
+      },
+      "currentStop": 12,
+      "nextStop": {
+        "name": "Vasna",
+        "eta": "2024-01-15T14:50:00Z",
+        "distance": 1500
+      },
+      "occupancy": { "current": 52, "capacity": 60 },
+      "status": "delayed",
+      "delay": 5
+    },
+    {
+      "id": "VG-05-IJ-6789",
+      "routeId": "route_15",
+      "routeNumber": "15",
+      "routeName": "Makarpura → Manjalpur",
+      "currentLocation": {
+        "lat": 22.2650,
+        "lng": 73.2100,
+        "timestamp": "2024-01-15T14:36:00Z"
+      },
+      "currentStop": 6,
+      "nextStop": {
+        "name": "Tandalja Road",
+        "eta": "2024-01-15T14:44:00Z",
+        "distance": 600
+      },
+      "occupancy": { "current": 18, "capacity": 50 },
+      "status": "active",
+      "delay": 0
+    },
+    {
+      "id": "VG-06-KL-7890",
+      "routeId": "route_7",
+      "routeNumber": "7",
+      "routeName": "Nizampura → Fatehgunj",
+      "currentLocation": {
+        "lat": 22.3200,
+        "lng": 73.1750,
+        "timestamp": "2024-01-15T14:37:00Z"
+      },
+      "currentStop": 10,
+      "nextStop": {
+        "name": "Gorwa",
+        "eta": "2024-01-15T14:48:00Z",
+        "distance": 900
+      },
+      "occupancy": { "current": 42, "capacity": 60 },
+      "status": "active",
+      "delay": 0
+    },
+    {
+      "id": "VG-07-MN-8901",
+      "routeId": "route_25",
+      "routeNumber": "25",
+      "routeName": "Karelibaug → Sayajigunj",
+      "currentLocation": {
+        "lat": 22.2850,
+        "lng": 73.1650,
+        "timestamp": "2024-01-15T14:38:00Z"
+      },
+      "currentStop": 4,
+      "nextStop": {
+        "name": "Waghodia Road",
+        "eta": "2024-01-15T14:52:00Z",
+        "distance": 1300
+      },
+      "occupancy": { "current": 35, "capacity": 55 },
+      "status": "active",
+      "delay": 0
+    },
+    {
+      "id": "VG-08-OP-9012",
+      "routeId": "route_101",
+      "routeNumber": "101",
+      "routeName": "GTPL → Sama Savli",
+      "currentLocation": {
+        "lat": 22.2950,
+        "lng": 73.1880,
+        "timestamp": "2024-01-15T14:39:00Z"
+      },
+      "currentStop": 2,
+      "nextStop": {
+        "name": "LIC Crossing",
+        "eta": "2024-01-15T14:46:00Z",
+        "distance": 350
+      },
+      "occupancy": { "current": 55, "capacity": 60 },
+      "status": "active",
+      "delay": 0
+    }
+  ]
+}

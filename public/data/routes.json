@@ -1,0 +1,139 @@
+{
+  "routes": [
+    {
+      "id": "route_101",
+      "routeNumber": "101",
+      "routeName": "GTPL → Sama Savli",
+      "source": "GTPL",
+      "destination": "Sama Savli",
+      "distance": 35,
+      "polyline": [
+        [22.3039, 73.1930],
+        [22.3050, 73.1940],
+        [22.3065, 73.1955],
+        [22.3080, 73.1970],
+        [22.3100, 73.1990],
+        [22.3120, 73.2010]
+      ],
+      "stops": [
+        { "id": "stop_101_1", "sequence": 1, "name": "GTPL", "lat": 22.3039, "lng": 73.1930, "distance": 0, "estimatedTime": "6:00 AM" },
+        { "id": "stop_101_2", "sequence": 2, "name": "LIC Crossing", "lat": 22.3050, "lng": 73.1940, "distance": 1.2, "estimatedTime": "6:12 AM" },
+        { "id": "stop_101_3", "sequence": 3, "name": "Railway Station", "lat": 22.3065, "lng": 73.1955, "distance": 2.5, "estimatedTime": "6:25 AM" },
+        { "id": "stop_101_4", "sequence": 4, "name": "ISCON Circle", "lat": 22.3080, "lng": 73.1970, "distance": 3.8, "estimatedTime": "6:35 AM" },
+        { "id": "stop_101_5", "sequence": 5, "name": "Vijay Char Rasta", "lat": 22.3100, "lng": 73.1990, "distance": 5.0, "estimatedTime": "6:42 AM" },
+        { "id": "stop_101_6", "sequence": 6, "name": "Vasna", "lat": 22.3120, "lng": 73.2010, "distance": 6.5, "estimatedTime": "6:50 AM" },
+        { "id": "stop_101_7", "sequence": 7, "name": "Akota", "lat": 22.3140, "lng": 73.2030, "distance": 8.0, "estimatedTime": "7:00 AM" },
+        { "id": "stop_101_8", "sequence": 8, "name": "Bhavanipur", "lat": 22.3160, "lng": 73.2050, "distance": 9.5, "estimatedTime": "7:10 AM" }
+      ],
+      "operatingHours": { "firstBus": "06:00", "lastBus": "23:00", "frequency": 20 },
+      "fare": { "base": 10, "distanceBased": [{ "km": 5, "fare": 10 }, { "km": 10, "fare": 15 }, { "km": 15, "fare": 20 }, { "km": 20, "fare": 25 }] },
+      "activeFleet": 8
+    },
+    {
+      "id": "route_5",
+      "routeNumber": "5",
+      "routeName": "LIC → RTO Char Rasta",
+      "source": "LIC",
+      "destination": "RTO Char Rasta",
+      "distance": 12,
+      "polyline": [
+        [22.2900, 73.1800],
+        [22.2920, 73.1820],
+        [22.2940, 73.1840]
+      ],
+      "stops": [
+        { "id": "stop_5_1", "sequence": 1, "name": "LIC", "lat": 22.2900, "lng": 73.1800, "distance": 0, "estimatedTime": "5:30 AM" },
+        { "id": "stop_5_2", "sequence": 2, "name": "ISCON Circle", "lat": 22.2920, "lng": 73.1820, "distance": 2.0, "estimatedTime": "5:42 AM" },
+        { "id": "stop_5_3", "sequence": 3, "name": "Vijay Char Rasta", "lat": 22.2940, "lng": 73.1840, "distance": 4.0, "estimatedTime": "5:50 AM" },
+        { "id": "stop_5_4", "sequence": 4, "name": "RTO Char Rasta", "lat": 22.2960, "lng": 73.1860, "distance": 6.0, "estimatedTime": "6:00 AM" }
+      ],
+      "operatingHours": { "firstBus": "05:30", "lastBus": "22:30", "frequency": 15 },
+      "fare": { "base": 10, "distanceBased": [{ "km": 5, "fare": 10 }, { "km": 10, "fare": 15 }] },
+      "activeFleet": 6
+    },
+    {
+      "id": "route_50",
+      "routeNumber": "50",
+      "routeName": "Tandalja → Akota",
+      "source": "Tandalja",
+      "destination": "Akota",
+      "distance": 18,
+      "polyline": [
+        [22.2750, 73.1950],
+        [22.2770, 73.1970],
+        [22.2790, 73.1990]
+      ],
+      "stops": [
+        { "id": "stop_50_1", "sequence": 1, "name": "Tandalja", "lat": 22.2750, "lng": 73.1950, "distance": 0, "estimatedTime": "6:00 AM" },
+        { "id": "stop_50_2", "sequence": 2, "name": "Bhavanipur", "lat": 22.2770, "lng": 73.1970, "distance": 3.0, "estimatedTime": "6:15 AM" },
+        { "id": "stop_50_3", "sequence": 3, "name": "Akota", "lat": 22.2790, "lng": 73.1990, "distance": 6.0, "estimatedTime": "6:30 AM" }
+      ],
+      "operatingHours": { "firstBus": "06:00", "lastBus": "22:00", "frequency": 25 },
+      "fare": { "base": 10, "distanceBased": [{ "km": 5, "fare": 10 }, { "km": 10, "fare": 15 }, { "km": 15, "fare": 20 }] },
+      "activeFleet": 4
+    },
+    {
+      "id": "route_15",
+      "routeNumber": "15",
+      "routeName": "Makarpura → Manjalpur",
+      "source": "Makarpura",
+      "destination": "Manjalpur",
+      "distance": 22,
+      "polyline": [
+        [22.2650, 73.2100],
+        [22.2670, 73.2120],
+        [22.2690, 73.2140]
+      ],
+      "stops": [
+        { "id": "stop_15_1", "sequence": 1, "name": "Makarpura", "lat": 22.2650, "lng": 73.2100, "distance": 0, "estimatedTime": "6:00 AM" },
+        { "id": "stop_15_2", "sequence": 2, "name": "Tandalja Road", "lat": 22.2670, "lng": 73.2120, "distance": 2.5, "estimatedTime": "6:10 AM" },
+        { "id": "stop_15_3", "sequence": 3, "name": "Manjalpur", "lat": 22.2690, "lng": 73.2140, "distance": 5.0, "estimatedTime": "6:20 AM" }
+      ],
+      "operatingHours": { "firstBus": "06:00", "lastBus": "21:30", "frequency": 30 },
+      "fare": { "base": 10, "distanceBased": [{ "km": 5, "fare": 10 }, { "km": 10, "fare": 15 }, { "km": 15, "fare": 20 }] },
+      "activeFleet": 3
+    },
+    {
+      "id": "route_7",
+      "routeNumber": "7",
+      "routeName": "Nizampura → Fatehgunj",
+      "source": "Nizampura",
+      "destination": "Fatehgunj",
+      "distance": 15,
+      "polyline": [
+        [22.3200, 73.1750],
+        [22.3220, 73.1770],
+        [22.3240, 73.1790]
+      ],
+      "stops": [
+        { "id": "stop_7_1", "sequence": 1, "name": "Nizampura", "lat": 22.3200, "lng": 73.1750, "distance": 0, "estimatedTime": "5:45 AM" },
+        { "id": "stop_7_2", "sequence": 2, "name": "Gorwa", "lat": 22.3220, "lng": 73.1770, "distance": 2.0, "estimatedTime": "5:55 AM" },
+        { "id": "stop_7_3", "sequence": 3, "name": "Fatehgunj", "lat": 22.3240, "lng": 73.1790, "distance": 4.0, "estimatedTime": "6:05 AM" }
+      ],
+      "operatingHours": { "firstBus": "05:45", "lastBus": "22:00", "frequency": 20 },
+      "fare": { "base": 10, "distanceBased": [{ "km": 5, "fare": 10 }, { "km": 10, "fare": 15 }] },
+      "activeFleet": 5
+    },
+    {
+      "id": "route_25",
+      "routeNumber": "25",
+      "routeName": "Karelibaug → Sayajigunj",
+      "source": "Karelibaug",
+      "destination": "Sayajigunj",
+      "distance": 20,
+      "polyline": [
+        [22.2850, 73.1650],
+        [22.2870, 73.1670],
+        [22.2890, 73.1690]
+      ],
+      "stops": [
+        { "id": "stop_25_1", "sequence": 1, "name": "Karelibaug", "lat": 22.2850, "lng": 73.1650, "distance": 0, "estimatedTime": "6:00 AM" },
+        { "id": "stop_25_2", "sequence": 2, "name": "Waghodia Road", "lat": 22.2870, "lng": 73.1670, "distance": 2.5, "estimatedTime": "6:10 AM" },
+        { "id": "stop_25_3", "sequence": 3, "name": "Sayajigunj", "lat": 22.2890, "lng": 73.1690, "distance": 5.0, "estimatedTime": "6:20 AM" }
+      ],
+      "operatingHours": { "firstBus": "06:00", "lastBus": "21:00", "frequency": 25 },
+      "fare": { "base": 10, "distanceBased": [{ "km": 5, "fare": 10 }, { "km": 10, "fare": 15 }, { "km": 15, "fare": 20 }] },
+      "activeFleet": 4
+    }
+  ]
+}

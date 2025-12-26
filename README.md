@@ -1,36 +1,121 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Vadodara City Bus - MVP Design
 
-## Getting Started
+A production-ready, Figma-quality MVP design for the Vadodara City Bus application, optimized for daily commuters.
 
-First, run the development server:
+## 🎨 Design System
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+### Color Palette
+- **Government Blue**: `#003DA5` - Trustworthy, official
+- **Safety Green**: `#2ECC71` - Active buses, positive action
+- **Warning Orange**: `#FF9500` - Delays, alerts
+- **Neutral Grey**: `#F5F5F5` - Backgrounds
+- **Dark Text**: `#1A1A1A` - Readability
+
+### Typography
+- Font Stack: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto
+- H1 (24px, Bold): Page titles
+- H2 (20px, Semi-Bold): Section headers
+- Body (16px, Regular): Main content
+- Caption (14px, Regular): Secondary info
+
+### Spacing
+- xs: 4px, sm: 8px, md: 16px, lg: 24px, xl: 32px, 2xl: 48px
+
+## 📱 Features
+
+### 1. Live Tracking (Default Tab)
+- Interactive map view with bus markers
+- Real-time bus positions (simulated)
+- Search by route or stop
+- Filter by status (All, Active, Delayed)
+- Bus details bottom sheet
+
+### 2. Routes & Schedule
+- Search routes by number or name
+- Route cards with stops, timings, frequency
+- Route details view with stop list
+- Filter options (All, Frequent, Nearby)
+
+### 3. Fare Information
+- Distance-based fare chart
+- Special pass options (Daily, Weekly, Monthly)
+- Popular routes fare reference
+- Payment methods
+
+### 4. Grievance
+- Multi-step complaint form
+- Category selection
+- Attachments (photo/video)
+- Track complaints
+- FAQ section
+
+### 5. Settings
+- Push notifications toggle
+- Dark mode toggle
+- Language selection (English, Gujarati, Hindi)
+- About app section
+
+## 🏗️ Architecture
+
+```
+src/
+├── app/
+│   ├── page.tsx (Live Tracking)
+│   ├── routes/page.tsx
+│   ├── fare/page.tsx
+│   ├── grievance/page.tsx
+│   └── settings/page.tsx
+├── components/
+│   ├── Layout/ (Header, BottomNavigation, Container)
+│   ├── Cards/ (BusCard, RouteCard, BusDetailsCard)
+│   ├── Forms/ (SearchBar, GrievanceForm)
+│   ├── Map/ (MapView)
+│   ├── Modals/ (Modal, BottomSheet)
+│   └── Common/ (Button, Badge, Loading)
+├── context/
+│   └── AppContext.tsx
+├── types/
+│   └── index.ts
+├── utils/
+│   ├── constants.ts
+│   ├── helpers.ts
+│   ├── mockData.ts
+│   └── cn.ts
+└── public/
+    └── data/
+        ├── buses.json
+        └── routes.json
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Getting Started
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+# Install dependencies
+npm install
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+# Run development server
+npm run dev
 
-## Learn More
+# Build for production
+npm run build
 
-To learn more about Next.js, take a look at the following resources:
+# Start production server
+npm start
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🛠️ Technology Stack
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **Framework**: Next.js 16 with React 19
+- **Styling**: Tailwind CSS 4
+- **Icons**: Lucide React
+- **Language**: TypeScript
+- **State Management**: React Context API
 
-## Deploy on Vercel
+## 📱 Responsive Design
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- **Mobile** (375px - 768px): Bottom navigation, bottom sheets
+- **Desktop/Tablet** (769px+): Sidebar navigation, sticky panels
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📄 License
+
+MIT
